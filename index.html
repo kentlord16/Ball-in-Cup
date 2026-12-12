@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f2ea" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="Flick your phone, catch the ball. That's it." />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Ball in Cup</title>
+  </head>
+  <body data-skin="wood" class="menu-open">
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div id="streak"><b>0</b><span>in a row</span></div>
+      <div id="stats"></div>
+      <button id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+    <div id="hint"></div>
+
+    <div id="menu" class="overlay">
+      <div class="card">
+        <h1><span>Ball</span> <em>in</em> <span>Cup</span></h1>
+        <p class="tag">Flick your phone. Catch the ball. That's it.</p>
+
+        <button id="playMotion" class="big primary">📱 Play: flick your phone</button>
+        <button id="playTouch" class="big">👆 Play with touch</button>
+        <p id="menuNote" class="note"></p>
+
+        <div class="row">
+          <label>Mode</label>
+          <div class="seg">
+            <button data-mode="arcade">Arcade</button>
+            <button data-mode="pro">Pro</button>
+          </div>
+        </div>
+        <div class="row">
+          <label>Flick power</label>
+          <div class="seg">
+            <button data-power="gentle">Gentle</button>
+            <button data-power="normal">Normal</button>
+            <button data-power="wild">Wild</button>
+          </div>
+        </div>
+        <div class="row">
+          <label>Toy</label>
+          <div class="seg">
+            <button data-skin="wood">Wood</button>
+            <button data-skin="rainbow">Rainbow</button>
+            <button data-skin="party">Party</button>
+          </div>
+        </div>
+        <button id="sound" class="small">🔊 Sound on</button>
+
+        <details>
+          <summary>How to play</summary>
+          <p>
+            Hold the phone upright like the toy's handle. <b>Flick it up</b> and stop: the ball keeps going, just like the
+            real thing. Then move the phone to get the cup under it. Tilting swings the ball.
+          </p>
+          <p><b>Arcade</b> has a bigger cup and a little help. <b>Pro</b> is pure physics: swing first, then pull.</p>
+          <p>If the ball barely moves, set Flick power to Gentle. If it flies everywhere, try Wild.</p>
+          <p>No motion sensor? Drag anywhere to move the cup. On a laptop, Space flicks.</p>
+        </details>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
